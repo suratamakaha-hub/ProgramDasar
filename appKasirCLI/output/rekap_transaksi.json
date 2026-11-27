@@ -1,0 +1,57 @@
+{
+  "total_transaksi_valid": 4,
+  "total_omzet": 250000,
+  "rekap_per_metode": {
+    "QRIS": {
+      "jumlah_transaksi": 2,
+      "total_nominal": 100000
+    },
+    "TRANSFER": {
+      "jumlah_transaksi": 1,
+      "total_nominal": 120000
+    },
+    "TUNAI": {
+      "jumlah_transaksi": 1,
+      "total_nominal": 30000
+    }
+  },
+  "rata_rata_per_metode": {
+    "QRIS": 50000.0,
+    "TRANSFER": 120000.0,
+    "TUNAI": 30000.0
+  },
+  "transaksi_valid": [
+    {
+      "id_transaksi": "TRX-001",
+      "tanggal": "2026-11-25",
+      "kasir": "Rina",
+      "metode": "QRIS",
+      "nominal": 45000,
+      "status": "LUNAS"
+    },
+    {
+      "id_transaksi": "TRX-002",
+      "tanggal": "2026-11-25",
+      "kasir": "Rina",
+      "metode": "TUNAI",
+      "nominal": 30000,
+      "status": "LUNAS"
+    },
+    {
+      "id_transaksi": "TRX-003",
+      "tanggal": "2026-11-25",
+      "kasir": "Budi",
+      "metode": "TRANSFER",
+      "nominal": 120000,
+      "status": "LUNAS"
+    },
+    {
+      "id_transaksi": "TRX-007",
+      "tanggal": "2026-11-25",
+      "kasir": "Rina",
+      "metode": "QRIS",
+      "nominal": 55000,
+      "status": "LUNAS"
+    }
+  ]
+}
